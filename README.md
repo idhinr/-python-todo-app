@@ -1,2 +1,2 @@
-# -python-todo-app
+# -python-demo
 A simple Python web application for managing tasks with user authentication
